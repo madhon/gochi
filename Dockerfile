@@ -1,4 +1,4 @@
-ARG GOVERSION=1.27.4
+ARG GOVERSION=1.27.5
 
 # Step 1: Builder
 FROM --platform=$BUILDPLATFORM golang:${GOVERSION} AS builder
